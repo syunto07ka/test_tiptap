@@ -1,0 +1,17 @@
+.editor-image {
+  max-width: 320px;
+  display: block;
+  margin: 10px 0;
+}
+
+.ProseMirror img {
+  max-width: 320px;
+}
+
+/* .ProseMirror .editor-image {
+} */
+
+[data-type="image"] img {
+  width: 320px !important;
+  height: auto !important;
+}
